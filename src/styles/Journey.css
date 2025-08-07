@@ -1,0 +1,82 @@
+/* src/styles/Journey.css */
+
+.journey-container {
+  padding: 2rem;
+  background-color: #fafaff;
+  border-radius: 12px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.journey-title {
+  font-size: 2rem;
+  text-align: center;
+  color: #374785;
+  margin-bottom: 2rem;
+  font-weight: bold;
+}
+
+.timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.timeline-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.timeline-item.left {
+  flex-direction: row;
+}
+
+.timeline-item.right {
+  flex-direction: row-reverse;
+}
+
+.timeline-icon {
+  background: #f7d6e0;
+  font-size: 1.5rem;
+  padding: 1rem;
+  border-radius: 50%;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.timeline-content {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+  max-width: 600px;
+}
+
+.timeline-content h3 {
+  font-size: 1rem;
+  color: #888;
+}
+
+.timeline-content h4 {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.timeline-content p {
+  font-size: 0.95rem;
+  color: #444;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .timeline-item {
+    flex-direction: column !important;
+    text-align: center;
+  }
+
+  .timeline-content {
+    max-width: 100%;
+  }
+}

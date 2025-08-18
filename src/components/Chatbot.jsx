@@ -1,5 +1,3 @@
-// Chatbot component code
-
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import "../styles/Chatbot.css";
@@ -21,11 +19,14 @@ const Chatbot = () => {
     setLoading(true);
 
     try {
-      const res = await fetch("http://localhost:5000/chat", {
+      const res = await fetch("https://my-portfolio-pls8.onrender.com/chat", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ message: input })
       });
+
+      if (!res.ok) throw new Error("Network response was not ok");
+
       const data = await res.json();
       setMessages((prev) => [...prev, { sender: "bot", text: data.reply }]);
     } catch (err) {
@@ -34,15 +35,14 @@ const Chatbot = () => {
         { sender: "bot", text: "Error: Could not connect to backend." }
       ]);
     }
+
     setLoading(false);
   };
 
   return (
     <div>
-      {/* Floating Button */}
       <button className="chatbot-btn" onClick={() => setIsOpen(!isOpen)}>💬</button>
 
-      {/* Chat Window */}
       {isOpen && (
         <motion.div
           className="chatbot-window"

@@ -2,7 +2,7 @@
 
 .blogs-container {
   padding: 2rem;
-  background-color: #fafaff;
+  background-color: #0a192f; /* Deep Navy */
   border-radius: 12px;
   max-width: 1200px;
   margin: 0 auto;
@@ -11,7 +11,7 @@
 .blogs-title {
   font-size: 2rem;
   text-align: center;
-  color: #374785;
+  color: #ffffff; /* White */
   margin-bottom: 2rem;
   font-weight: bold;
 }
@@ -24,12 +24,12 @@
 }
 
 .blog-card {
-  background: #fffefc;
-  border: 2px dashed #f3c9dc;
+  background: #112240; /* Slightly lighter navy */
+  border: 2px dashed #64ffda; /* Aqua */
   border-radius: 16px;
   padding: 1.5rem;
   width: 320px;
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
   transition: all 0.3s ease;
   display: flex;
   flex-direction: column;
@@ -40,10 +40,12 @@
   width: 70px;
   height: 70px;
   margin-bottom: 1rem;
+  border-radius: 50%;
+  border: 2px solid #64ffda; /* Aqua Border */
 }
 
 .blog-card h3 {
-  color: #222;
+  color: #ffffff; /* White */
   font-size: 1.1rem;
   margin-bottom: 0.5rem;
   text-align: center;
@@ -51,27 +53,32 @@
 
 .blog-card p {
   font-size: 0.9rem;
-  color: #444;
+  color: #cbd5e1; /* Light gray-blue text */
   text-align: center;
 }
 
 .blog-full-content {
   margin-top: 1rem;
-  background: #f9f9ff;
+  background: #1e2a3a; /* Dark background */
   padding: 0.8rem;
   border-radius: 8px;
   font-size: 0.85rem;
-  color: #333;
+  color: #e2e8f0; /* Soft light text */
   white-space: pre-line;
 }
 
 .read-btn {
   margin-top: 1rem;
-  background-color: #f7d6e0;
+  background-color: #64ffda; /* Aqua */
   border: none;
   padding: 0.5rem 1rem;
   border-radius: 10px;
   font-weight: bold;
   cursor: pointer;
-  color: #222;
+  color: #0a192f; /* Deep Navy */
+  transition: background-color 0.3s ease;
+}
+
+.read-btn:hover {
+  background-color: #52e0c4;
 }

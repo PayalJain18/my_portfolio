@@ -2,13 +2,14 @@
   position: fixed;
   bottom: 20px;
   right: 20px;
-  background: #f7d6e0;
+  background: #64ffda; /* Aqua */
   border: none;
   border-radius: 50%;
   padding: 12px;
   font-size: 1.5rem;
   cursor: pointer;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  color: #0a192f; /* Navy text/icon */
 }
 
 .chatbot-window {
@@ -16,26 +17,28 @@
   bottom: 80px;
   right: 20px;
   width: 300px;
-  background: #fffafc;
+  background: #112240; /* Slightly lighter Navy */
   border-radius: 12px;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
   display: flex;
   flex-direction: column;
   overflow: hidden;
 }
 
 .chat-header {
-  background: #f3c4d3;
+  background: #0a192f; /* Deep Navy */
   padding: 10px;
   display: flex;
   justify-content: space-between;
-  color: #333;
+  color: #64ffda; /* Aqua Text */
+  font-weight: bold;
 }
 
 .chat-body {
   flex: 1;
   padding: 10px;
   overflow-y: auto;
+  background-color: #1e2a3a; /* Chat background */
 }
 
 .chat-bubble {
@@ -44,39 +47,46 @@
   border-radius: 10px;
   margin-bottom: 6px;
   font-size: 0.9rem;
+  color: #e2e8f0; /* Light text */
 }
 
 .chat-bubble.user {
-  background: #f7d6e0;
+  background: #64ffda; /* Aqua */
   align-self: flex-end;
+  color: #0a192f; /* Navy text */
 }
 
 .chat-bubble.bot {
-  background: #f0f0f0;
+  background: #233554; /* Dark Navy for bot */
   align-self: flex-start;
 }
 
 .typing {
   font-size: 0.8rem;
-  color: #666;
+  color: #94a3b8; /* Muted light text */
   font-style: italic;
 }
 
 .chat-input {
   display: flex;
-  border-top: 1px solid #ddd;
+  border-top: 1px solid #1e293b;
+  background: #0f172a;
 }
 
 .chat-input input {
   flex: 1;
   padding: 8px;
+  background: transparent;
+  color: #e2e8f0;
   border: none;
   outline: none;
 }
 
 .chat-input button {
-  background: #f7d6e0;
+  background: #64ffda; /* Aqua */
   border: none;
   padding: 8px 12px;
   cursor: pointer;
+  color: #0a192f;
+  font-weight: bold;
 }

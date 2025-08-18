@@ -1,4 +1,3 @@
-
 .thanks-container {
   min-height: 60vh;
   display: flex;
@@ -8,5 +7,11 @@
   text-align: center;
   padding: 2rem;
   font-size: 1.2rem;
-  color: #113e63;
+  background-color: #0a192f; /* Deep Navy */
+  color: #ffffff; /* White Text */
+}
+
+.aqua-text {
+  color: #64ffda; /* Aqua Highlight */
+  font-weight: bold;
 }

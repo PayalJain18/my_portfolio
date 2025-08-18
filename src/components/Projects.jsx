@@ -21,7 +21,7 @@ const projects = [
       "This project preprocesses tweet text (cleaning, stopwords, TF-IDF) and trains a logistic regression classifier. Includes a Streamlit UI for running instant sentiment checks and visualizing performance metrics (confusion matrix, accuracy).",
     tech: ["Python", "NLP", "scikit-learn", "Streamlit", "pandas", "nltk"],
     github: "https://github.com/PayalJain18/Twitter_Sentiment_Analysis",
-    live: "https://your-live-link-or-demo",
+    live: "https://twittersentimentanalysis-gqbpetzuyyakmsssbl3xcc.streamlit.app/",
     image: twitterImg,
   },
   {
@@ -33,7 +33,7 @@ const projects = [
       "Trained logistic regression on the Breast Cancer Wisconsin dataset with scaling and evaluation metrics. A React frontend lets users input features and get predictions; backend served via Flask.",
     tech: ["Python", "sklearn", "React", "Flask", "Railway (deployed)"],
     github: "https://github.com/PayalJain18/Breast_Cancer_Project-",
-    live: "https://your-live-link-or-demo",
+    live: "https://github.com/PayalJain18/Breast_Cancer_Project-",
     image: breastImg,
   },
   {
@@ -45,7 +45,7 @@ const projects = [
       "Custom CNN (TensorFlow / Keras) trained on Kaggle plant disease dataset. Includes preprocessing, augmentation, and evaluation charts. Suitable for extension to mobile or web deployment.",
     tech: ["TensorFlow", "Keras", "OpenCV", "Python"],
     github: "https://github.com/PayalJain18/Plant-Disease-Detection-System",
-    live: "https://your-live-link-or-demo",
+    live: "https://github.com/PayalJain18/Plant-Disease-Detection-System",
     image: plantImg,
   },
   {
@@ -69,7 +69,7 @@ const projects = [
       "Users can mint NFTs, interact with a 3D environment (Three.js / A-Frame), and manage ownership via smart contracts (Solidity / Hardhat). Integrates MetaMask and uses ERC-721 standard.",
     tech: ["Solidity", "React", "Three.js", "Hardhat", "Ethers.js"],
     github: "https://github.com/PayalJain18/metaverse",
-    live: "https://your-live-link-or-demo",
+    live: "https://github.com/PayalJain18/metaverse",
     image: metaverseImg,
   },
   {
@@ -81,7 +81,7 @@ const projects = [
       "Searches YouTube videos, shows thumbnails and metadata, and plays videos inline. Demonstrates API usage, state management and responsive UI.",
     tech: ["React", "YouTube Data API", "Axios"],
     github: "https://github.com/PayalJain18/Youtube-Video-Player",
-    live: "https://your-live-link-or-demo",
+    live: "https://github.com/PayalJain18/Youtube-Video-Player",
     image: youtubeImg,
   },
 ];

@@ -4,14 +4,14 @@
   max-width: 1200px;
   margin: 2rem auto;
   padding: 1.5rem;
-  background: linear-gradient(180deg,#fffafa 0%, #fbfbff 100%);
+  background: #0a192f; /* Deep Navy Background */
   border-radius: 14px;
 }
 
 .projects-title {
   text-align: center;
   font-size: 2rem;
-  color: #374785;
+  color: #64ffda; /* Aqua Title */
   margin-bottom: 1.25rem;
   font-weight: 700;
 }
@@ -24,14 +24,14 @@
 
 /* Card */
 .project-card {
-  background: linear-gradient(180deg,#ffffff,#fffaf6);
+  background: #112240; /* Slightly lighter navy */
   border-radius: 12px;
-  box-shadow: 0 8px 20px rgba(34,34,60,0.06);
+  box-shadow: 0 8px 20px rgba(0, 255, 255, 0.1);
   cursor: pointer;
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  transition: transform .25s ease;
+  transition: transform 0.25s ease;
 }
 
 .project-image-wrap {
@@ -40,7 +40,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(90deg,#f7f0ff,#fff0f0);
+  background: #0a192f;
 }
 
 .project-image {
@@ -56,17 +56,18 @@
   display: flex;
   flex-direction: column;
   gap: 0.65rem;
+  color: white;
 }
 
 .project-title {
   font-size: 1.05rem;
   margin: 0;
-  color: #232323;
+  color: #64ffda;
   font-weight: 700;
 }
 
 .project-short {
-  color: #555;
+  color: #cbd5e1;
   font-size: 0.92rem;
 }
 
@@ -78,12 +79,12 @@
 }
 
 .tech-pill {
-  background: #fff0f6;
-  color: #5a3d6b;
+  background: #112240;
+  color: #64ffda;
   padding: 0.25rem 0.5rem;
   border-radius: 999px;
   font-size: 0.78rem;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+  box-shadow: 0 2px 6px rgba(0, 255, 255, 0.15);
 }
 
 /* links */
@@ -96,8 +97,8 @@
 .link-btn {
   padding: 0.45rem 0.7rem;
   border-radius: 8px;
-  background: #f7d6e0;
-  color: #222;
+  background: #64ffda;
+  color: #0a192f;
   font-weight: 700;
   text-decoration: none;
   font-size: 0.85rem;
@@ -105,7 +106,8 @@
 
 .link-btn.outline {
   background: transparent;
-  border: 2px solid #f7d6e0;
+  border: 2px solid #64ffda;
+  color: #64ffda;
 }
 
 /* Modal */
@@ -116,16 +118,17 @@
   align-items: center;
   justify-content: center;
   z-index: 80;
-  background: rgba(20,20,30,0.45);
+  background: rgba(10, 25, 47, 0.85);
 }
 
 .project-modal {
   width: min(900px, 92%);
-  background: #fff;
+  background: #112240;
   border-radius: 12px;
   padding: 1rem;
-  box-shadow: 0 20px 60px rgba(4,8,23,0.35);
+  box-shadow: 0 20px 60px rgba(100, 255, 218, 0.2);
   z-index: 90;
+  color: white;
 }
 
 .modal-close {
@@ -134,6 +137,7 @@
   font-size: 1.15rem;
   float: right;
   cursor: pointer;
+  color: #64ffda;
 }
 
 .modal-top {
@@ -151,7 +155,7 @@
 
 .modal-body {
   margin-top: 1rem;
-  color: #333;
+  color: #ccd6f6;
   line-height: 1.6;
 }
 

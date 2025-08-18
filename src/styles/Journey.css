@@ -1,26 +1,45 @@
-/* src/styles/Journey.css */
-
 .journey-container {
   padding: 2rem;
-  background-color: #fafaff;
+  background-color: #0a192f; /* Navy Blue */
   border-radius: 12px;
   max-width: 1000px;
   margin: 0 auto;
+  text-align: center;
 }
 
 .journey-title {
   font-size: 2rem;
-  text-align: center;
-  color: #374785;
-  margin-bottom: 2rem;
+  color: #64ffda; /* Aqua accent */
+  margin-bottom: 1.5rem;
   font-weight: bold;
 }
 
+/* Animated Button */
+.journey-button {
+  background: linear-gradient(135deg, #64ffda, #0a192f);
+  color: #0a192f;
+  font-weight: bold;
+  font-size: 1.1rem;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 2rem;
+}
+
+.journey-button:hover {
+  background: linear-gradient(135deg, #0a192f, #64ffda);
+  color: #ffffff;
+}
+
+/* Timeline Styles */
 .timeline {
   position: relative;
   display: flex;
   flex-direction: column;
   gap: 2rem;
+  overflow: hidden; /* Smooth hide/show */
 }
 
 .timeline-item {
@@ -38,35 +57,37 @@
 }
 
 .timeline-icon {
-  background: #f7d6e0;
+  background: #112240; /* Dark navy */
+  color: #64ffda;
   font-size: 1.5rem;
   padding: 1rem;
   border-radius: 50%;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 3px 10px rgba(100, 255, 218, 0.1);
 }
 
 .timeline-content {
-  background: #fff;
+  background: #112240;
   border-radius: 8px;
   padding: 1rem 1.5rem;
-  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 3px 15px rgba(100, 255, 218, 0.05);
   max-width: 600px;
+  text-align: left;
 }
 
 .timeline-content h3 {
   font-size: 1rem;
-  color: #888;
+  color: #8892b0;
 }
 
 .timeline-content h4 {
   font-size: 1.2rem;
-  color: #333;
+  color: #ffffff;
   margin-bottom: 0.5rem;
 }
 
 .timeline-content p {
   font-size: 0.95rem;
-  color: #444;
+  color: #ccd6f6;
   line-height: 1.5;
 }
 

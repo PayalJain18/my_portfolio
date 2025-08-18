@@ -1,25 +1,26 @@
-/* Contact.css - pastel / light theme with modal form */
+/* Contact.css - Navy Blue + White + Aqua Accent Theme */
 
 /* container */
 .contact-section {
   padding: 1.6rem;
-  background: linear-gradient(180deg, #f4fbff 0%, #ffffff 100%);
+  background-color: #0a192f;
   border-radius: 12px;
   margin: 1rem auto;
   max-width: 980px;
-  box-shadow: 0 6px 24px rgba(8,24,40,0.04);
+  box-shadow: 0 6px 24px rgba(100, 255, 218, 0.1);
 }
 
+/* titles */
 .contact-title {
   font-size: 1.6rem;
-  color: #0f3560;
+  color: #ffffff;
   margin-bottom: 6px;
   text-align: center;
 }
 
 .contact-sub {
   text-align: center;
-  color: #3b556f;
+  color: #a8b2d1;
   margin-bottom: 12px;
   font-size: 0.95rem;
 }
@@ -52,15 +53,14 @@
   height: 64px;
   border-radius: 12px;
   transition: transform 160ms ease, box-shadow 160ms ease;
-  box-shadow: 0 6px 18px rgba(16,56,96,0.06);
-  background: linear-gradient(180deg,#ffffff,#f6fbff);
-  border: 1px solid rgba(17,62,99,0.06);
+  background-color: #112240;
+  border: 1px solid rgba(100, 255, 218, 0.2);
   text-decoration: none;
 }
 
 .icon-link:hover {
   transform: translateY(-6px) scale(1.03);
-  box-shadow: 0 14px 36px rgba(17,62,99,0.12);
+  box-shadow: 0 14px 36px rgba(100, 255, 218, 0.3);
 }
 
 .icon-img {
@@ -69,7 +69,7 @@
   display: block;
 }
 
-/* CTA area next to icons */
+/* CTA area */
 .contact-cta {
   display: flex;
   flex-direction: column;
@@ -81,47 +81,52 @@
 }
 
 .contact-open-btn {
-  background: linear-gradient(90deg, #9fd3f7, #bfe6ff);
+  background-color: #64ffda;
   border: none;
   padding: 10px 16px;
   border-radius: 10px;
   cursor: pointer;
-  box-shadow: 0 8px 20px rgba(13,57,98,0.08);
   font-weight: 700;
-  color: #053049;
+  color: #0a192f;
+  transition: background 0.3s ease;
+}
+
+.contact-open-btn:hover {
+  background-color: #52e0c4;
 }
 
 .contact-open-btn:focus {
-  outline: 3px solid rgba(96,165,250,0.18);
+  outline: 3px solid rgba(100, 255, 218, 0.3);
 }
 
 /* small note */
 .contact-cta-note {
   font-size: 0.9rem;
-  color: #425b76;
+  color: #ccd6f6;
   text-align: center;
 }
 
-/* -------- Modal styles -------- */
+/* Modal backdrop */
 .contact-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(10, 25, 47, 0.45);
+  background: rgba(10, 25, 47, 0.8);
   display: flex;
   align-items: center;
   justify-content: center;
   z-index: 2000;
 }
 
+/* Modal */
 .contact-modal {
   width: 460px;
   max-width: calc(100% - 36px);
-  background: #ffffff;
+  background: #112240;
   border-radius: 14px;
   padding: 18px;
   position: relative;
-  box-shadow: 0 18px 60px rgba(2,12,30,0.24);
-  color: #10203a;
+  box-shadow: 0 18px 60px rgba(100, 255, 218, 0.15);
+  color: #ffffff;
 }
 
 .modal-close {
@@ -132,12 +137,13 @@
   background: transparent;
   font-size: 18px;
   cursor: pointer;
-  color: #5b6b7f;
+  color: #64ffda;
 }
 
 .contact-modal h3 {
   margin: 6px 0 12px;
   font-size: 1.15rem;
+  color: #ffffff;
 }
 
 /* form */
@@ -150,26 +156,26 @@
 .form-label {
   display: block;
   font-size: 13px;
-  color: #2f4a66;
+  color: #ccd6f6;
 }
 
 .contact-form input,
 .contact-form textarea {
   width: 100%;
   padding: 10px 12px;
-  border: 1px solid #e6eef8;
+  border: 1px solid #233554;
   border-radius: 8px;
   margin-top: 6px;
   outline: none;
   font-size: 0.95rem;
-  color: #0f2340;
-  background: #fcfeff;
+  color: #ffffff;
+  background: #0f213b;
 }
 
 .contact-form input:focus,
 .contact-form textarea:focus {
-  border-color: #9fd3f7;
-  box-shadow: 0 6px 18px rgba(96,165,250,0.08);
+  border-color: #64ffda;
+  box-shadow: 0 6px 18px rgba(100, 255, 218, 0.12);
 }
 
 /* actions */
@@ -180,18 +186,24 @@
 }
 
 .contact-form button[type="submit"] {
-  background: linear-gradient(90deg,#60a5fa,#7ec0ff);
-  color: #fff;
+  background-color: #64ffda;
+  color: #0a192f;
   border: none;
   padding: 9px 14px;
   border-radius: 8px;
   cursor: pointer;
   font-weight: 700;
+  transition: background 0.3s ease;
+}
+
+.contact-form button[type="submit"]:hover {
+  background-color: #52e0c4;
 }
 
 .btn-secondary {
   background: transparent;
-  border: 1px solid #dbeafe;
+  border: 1px solid #64ffda;
+  color: #64ffda;
   padding: 9px 12px;
   border-radius: 8px;
   cursor: pointer;
@@ -199,7 +211,7 @@
 
 /* status */
 .contact-status.ok {
-  color: #0b7a44;
+  color: #64ffda;
   margin-top: 8px;
   font-weight: 600;
 }

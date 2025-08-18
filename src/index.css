@@ -1,9 +1,23 @@
+/* Global Theme Styles - Navy Blue + White + Aqua */
+
 body {
   margin: 0;
   font-family: "Poppins", sans-serif;
-  background-color: #fffafc;
-  color: #333;
+  background-color: #0a192f; /* Deep Navy Background */
+  color: #ffffff; /* White text */
 }
+
+/* Theme-specific background */
+body.light {
+  background-color: #f9f9f9;
+  color: black;
+}
+
+body.dark {
+  background-color: #0a192f;
+  color: white;
+}
+/* Theme-specific background End*/
 
 section {
   padding: 50px 20px;
@@ -11,15 +25,22 @@ section {
 
 h1, h2, h3 {
   font-weight: 600;
-  color: #444;
+  color: #64ffda; /* Aqua accent for headings */
 }
 
 a {
   text-decoration: none;
-  color: inherit;
+  color: #64ffda; /* Aqua accent for links */
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #ffffff; /* White on hover */
 }
 
 .App {
   max-width: 1200px;
   margin: auto;
+  margin-top: 2rem;
 }

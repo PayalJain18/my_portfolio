@@ -22,7 +22,7 @@ export default function Connect() {
     setLoading(true);
 
     try {
-      const res = await fetch("http://localhost:5000/send-email", {
+      const res = await fetch("https://my-portfolio-pls8.onrender.com/send-email", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(form),

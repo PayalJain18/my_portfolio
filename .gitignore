@@ -1,0 +1,9 @@
+# Node modules
+node_modules/
+
+# npm lock file (optional)
+package-lock.json
+
+# Environment variables
+.env
+

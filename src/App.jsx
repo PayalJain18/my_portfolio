@@ -1,5 +1,5 @@
 import React from "react";
-import { BrowserRouter as Router, Routes, Route, useLocation } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route, useNavigate } from "react-router-dom";
 
 // ✅ Correct import of ThemeProvider (named import)
 import { ThemeProvider } from "./components/context/ThemeContext";
@@ -21,7 +21,7 @@ import Footer from "./components/Footer";
 function Portfolio() {
   return (
     <>
-     <Navbar />
+      <Navbar />
       <div className="App">
         <section id="about">
           <About />
@@ -55,16 +55,16 @@ function Portfolio() {
   );
 }
 
-// 🎯 Auto redirect after 2 seconds from /thanks
+// 🎯 Auto redirect after 2 seconds from /thanks using useNavigate
 function ThanksRedirect() {
-  const location = useLocation();
+  const navigate = useNavigate();
 
   React.useEffect(() => {
     const timer = setTimeout(() => {
-      window.location.href = "/#about";
+      navigate("/#about"); // SPA style, no reload
     }, 2000);
     return () => clearTimeout(timer);
-  }, [location]);
+  }, [navigate]);
 
   return <Thanks />;
 }
